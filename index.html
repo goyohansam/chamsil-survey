@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFD84D">
+<meta name="robots" content="noindex">
+<title>2027 참교육실 교사 수요조사</title>
+<meta name="description" content="2027년에 어떤 행사가 열리면 좋을지 알려 주세요. 약 5분, 익명 설문입니다. 참여하신 모든 분께 5,000원 상당 커피 쿠폰을 보내 드립니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027 참교육실 교사 수요조사">
+<meta property="og:description" content="약 5분, 익명 설문입니다. 참여하신 모든 분께 5,000원 상당 커피 쿠폰을 보내 드립니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23FF86AE' stroke='%232B2440' stroke-width='5'/%3E%3Cpath d='M20 33l8 8 16-17' fill='none' stroke='%232B2440' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+
+<style>
+/* ───────── 색과 글꼴 ───────── */
+:root{
+  --ink:#2B2440;
+  --ink-soft:#5B5470;
+  --line:#BDB6CF;
+  --white:#fff;
+  --yellow:#FFD84D;  --yellow-l:#FFF4BF;
+  --pink:#FF86AE;    --pink-l:#FFE0EA;
+  --blue:#62CBF2;    --blue-l:#D9F2FD;
+  --green:#5FD694;   --green-l:#D8F6E3;
+  --purple:#A58BFF;  --purple-l:#EAE3FF;
+  --orange:#FFA24A;
+  --red:#E63B62;
+  --red-text:#C2244A;
+  --display:"Jua","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --body:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  color-scheme:light;
+}
+.c-pink{--c:var(--pink);--cl:var(--pink-l)}
+.c-blue{--c:var(--blue);--cl:var(--blue-l)}
+.c-green{--c:var(--green);--cl:var(--green-l)}
+.c-purple{--c:var(--purple);--cl:var(--purple-l)}
+.c-yellow{--c:var(--yellow);--cl:var(--yellow-l)}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--yellow);color:var(--ink);
+  font-family:var(--body);font-size:17px;line-height:1.6;
+  word-break:keep-all;overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;
+}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+button,input,textarea{font:inherit;color:inherit}
+[hidden]{display:none !important}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ───────── 미리보기 알림 ───────── */
+.preview{background:var(--ink);color:var(--yellow);font-size:.85rem;padding:9px 0;text-align:center}
+
+/* ───────── 첫 화면 ───────── */
+.hero{background:var(--yellow);padding:18px 0 46px;overflow:hidden}
+.hero-art{display:block;width:100%;height:auto;overflow:visible;margin-bottom:6px}
+.org{
+  display:inline-block;background:var(--ink);color:#fff;
+  font-family:var(--display);font-size:.95rem;line-height:1;
+  padding:8px 14px 7px;border-radius:999px;
+}
+h1{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2.15rem,10.4vw,3.1rem);line-height:1.22;letter-spacing:-.01em;
+  margin:14px 0 18px;
+}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.facts li{
+  background:#fff;border:2.5px solid var(--ink);border-radius:999px;
+  font-family:var(--display);font-size:.98rem;line-height:1;padding:9px 14px 8px;
+}
+.ticket{
+  --n:11px;display:flex;align-items:center;gap:14px;
+  padding:16px 24px;border-radius:18px;
+  background:
+    radial-gradient(circle at 0 50%,transparent var(--n),#fff calc(var(--n) + .6px)) left/51% 100% no-repeat,
+    radial-gradient(circle at 100% 50%,transparent var(--n),#fff calc(var(--n) + .6px)) right/51% 100% no-repeat;
+}
+.ticket svg{flex:none;width:54px;height:54px}
+.ticket p{border-left:2.5px dashed var(--line);padding-left:14px;font-size:.95rem;line-height:1.45}
+.ticket strong{display:block;font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.25}
+
+/* ───────── 색종이 띠 ───────── */
+.band{position:relative;background:var(--bg);padding:48px 0 30px}
+.band::before{
+  content:"";position:absolute;left:0;right:0;top:-1px;height:14px;
+  background:radial-gradient(circle at 14px 0,var(--prev) 13.5px,transparent 14.2px) 0 0/28px 14px repeat-x;
+}
+.intro{--bg:#fff;--prev:var(--yellow)}
+.intro p{margin-bottom:16px}
+.intro li{position:relative;padding-left:30px;margin-bottom:10px;font-size:.97rem;line-height:1.55}
+.intro li::before{
+  content:"";position:absolute;left:0;top:.28em;width:18px;height:18px;border-radius:50%;
+  background:var(--d);border:2.5px solid var(--ink);
+}
+
+/* ───────── 스티커판 (진행 표시) ───────── */
+.board{position:sticky;top:0;z-index:30;background:#fff;border-bottom:2.5px solid var(--ink)}
+.board .wrap{display:flex;align-items:center;gap:10px}
+.dots{display:flex;flex:1;min-width:0;gap:3px}
+.dot{flex:1;max-width:22px;height:44px;display:grid;place-items:center;text-decoration:none}
+.dot i{
+  display:block;width:100%;max-width:17px;aspect-ratio:1;border-radius:50%;
+  background:#fff;border:2px dashed var(--line);transition:transform .2s;
+}
+.dot.is-done i{background:var(--c);border:2px solid var(--ink);transform:scale(1.08)}
+.dot.is-missing i{border:2.5px solid var(--red);background:#FFE3EA}
+.count{font-family:var(--display);font-size:1.05rem;line-height:1;white-space:nowrap;padding-top:2px}
+.saved{width:18px;height:18px;flex:none;opacity:.25;transition:opacity .3s}
+.saved.is-on{opacity:1}
+
+/* ───────── 파트 머리 ───────── */
+.part-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:22px}
+.part-num{
+  flex:none;width:52px;height:52px;border-radius:50%;
+  background:var(--c);border:2.5px solid var(--ink);
+  display:grid;place-items:center;font-family:var(--display);font-size:1.7rem;line-height:1;padding-top:3px;
+}
+.part-head h2{font-family:var(--display);font-weight:400;font-size:1.75rem;line-height:1.25;padding-top:6px}
+.part-head p{font-size:.93rem;line-height:1.55;color:var(--ink-soft);margin-top:6px}
+
+/* ───────── 문항 ───────── */
+.q{
+  background:#fff;border:2.5px solid transparent;border-radius:24px;
+  padding:20px 16px 18px;margin-bottom:14px;scroll-margin-top:60px;
+}
+.q.is-missing{border-color:var(--red)}
+.q-head{display:flex;gap:10px;align-items:flex-start}
+.q-num{
+  flex:none;width:34px;height:34px;border-radius:50%;margin-top:1px;
+  display:grid;place-items:center;font-family:var(--display);font-size:1.05rem;line-height:1;padding-top:2px;
+  background:#fff;border:2px dashed var(--line);transition:transform .25s cubic-bezier(.2,1.6,.4,1);
+}
+.q.is-done .q-num{background:var(--c);border:2.5px solid var(--ink);transform:rotate(-8deg) scale(1.06)}
+.q-title{font-family:var(--display);font-weight:400;font-size:1.22rem;line-height:1.4;padding-top:2px}
+.q-hint{font-size:.9rem;color:var(--ink-soft);margin:6px 0 0 44px;line-height:1.5}
+.q-body{margin-top:14px}
+.q-msg{color:var(--red-text);font-size:.92rem;margin-top:10px;line-height:1.5}
+.q-note{font-size:.9rem;color:var(--ink-soft);background:var(--cl);border-radius:14px;padding:11px 14px;margin-top:12px;line-height:1.55}
+
+.opts{display:grid;gap:8px}
+.opts-2{grid-template-columns:1fr 1fr}
+.chip{
+  position:relative;display:flex;align-items:center;gap:11px;
+  min-height:52px;padding:12px 14px;cursor:pointer;line-height:1.4;
+}
+.chip input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.chip-bg{
+  position:absolute;inset:0;border-radius:16px;
+  background:var(--cl);border:2.5px solid transparent;
+  transition:background .12s,border-color .12s;
+}
+.mark{
+  position:relative;flex:none;width:24px;height:24px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--ink);
+}
+.mark.sq{border-radius:7px}
+.mark::after{
+  content:"";position:absolute;left:6px;top:2px;width:7px;height:12px;
+  border:solid #fff;border-width:0 3px 3px 0;transform:rotate(42deg) scale(0);transition:transform .12s;
+}
+.chip-t{position:relative}
+.chip input:checked ~ .chip-bg{background:var(--c);border-color:var(--ink)}
+.chip input:checked ~ .mark{background:var(--ink)}
+.chip input:checked ~ .mark::after{transform:rotate(42deg) scale(1)}
+.chip input:focus-visible ~ .chip-bg{outline:3px solid var(--ink);outline-offset:2px}
+.chip:active .chip-bg{filter:brightness(.96)}
+
+.field{
+  display:block;width:100%;font-size:1rem;line-height:1.5;
+  background:var(--cl);border:2.5px solid transparent;border-radius:14px;padding:13px 14px;
+  -webkit-appearance:none;appearance:none;
+}
+.field::placeholder{color:#8C86A0}
+.field:focus{outline:none;background:#fff;border-color:var(--ink)}
+textarea.field{min-height:128px;resize:vertical}
+.other{margin-top:8px}
+.extra{display:block;margin-top:16px}
+.extra span{display:block;font-size:.95rem;margin-bottom:8px}
+.limit{color:var(--red-text);font-size:.9rem;margin-top:10px;line-height:1.5}
+
+/* 행사별 선택 (Q8) */
+.g-count{font-family:var(--display);font-size:1rem;background:var(--cl);border-radius:999px;padding:8px 16px 7px;display:inline-block;line-height:1.2}
+.g-row{padding:18px 0 16px;border-bottom:2.5px dashed var(--line);scroll-margin-top:70px}
+.g-row:last-child{border-bottom:0;padding-bottom:0}
+.g-row h4{font-family:var(--display);font-weight:400;font-size:1.12rem;line-height:1.35}
+.g-row h4 small{font-family:var(--body);font-size:.8rem;color:var(--red-text);margin-left:6px}
+.g-row p{font-size:.9rem;color:var(--ink-soft);line-height:1.5;margin:3px 0 10px}
+.g-opts{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.g-opts .chip{min-height:46px;padding:9px 8px;justify-content:center;text-align:center;font-size:.95rem}
+.g-opts .chip-bg{border-radius:13px}
+
+/* ───────── 제출 ───────── */
+.send{--bg:var(--yellow);padding-bottom:44px}
+.send h2{font-family:var(--display);font-weight:400;font-size:1.6rem;line-height:1.3;margin-bottom:8px}
+.send p{font-size:.95rem;line-height:1.55;margin-bottom:18px}
+.btn{
+  display:block;width:100%;min-height:62px;cursor:pointer;
+  font-family:var(--display);font-size:1.35rem;line-height:1;padding:4px 20px 0;
+  color:#fff;background:var(--ink);border:2.5px solid var(--ink);border-radius:999px;
+  box-shadow:0 6px 0 var(--pink);transition:transform .08s,box-shadow .08s;
+}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--pink)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn[disabled]{opacity:.7;cursor:progress}
+.btn-light{background:#fff;color:var(--ink);box-shadow:0 6px 0 var(--blue)}
+.btn-light:active{box-shadow:0 2px 0 var(--blue)}
+.alert{
+  background:#fff;border:2.5px solid var(--red);border-radius:18px;
+  padding:14px 16px;margin-bottom:18px;font-size:.95rem;line-height:1.55;
+}
+.alert strong{display:block;font-family:var(--display);font-weight:400;font-size:1.1rem;margin-bottom:4px}
+.alert a{color:var(--red-text);font-weight:bold}
+.linkbtn{background:none;border:0;padding:8px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-size:.92rem;color:var(--ink)}
+
+/* ───────── 제출 뒤 화면 ───────── */
+.done{position:relative;background:var(--yellow);padding:40px 0 30px;overflow:hidden;min-height:100vh}
+.done h2{font-family:var(--display);font-weight:400;font-size:2rem;line-height:1.25;margin:18px 0 8px}
+.done-lead{margin-bottom:26px}
+.stamp{display:block;width:168px;height:168px;color:var(--red);transform:rotate(-9deg);margin-left:-4px}
+.stamp text{font-family:var(--display);fill:currentColor}
+.done.is-fresh .stamp{animation:stamp .5s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-24deg) scale(2.3)}to{opacity:1;transform:rotate(-9deg) scale(1)}}
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.confetti i{position:absolute;top:-24px;display:block;animation:fall 2.2s cubic-bezier(.3,.6,.5,1) both}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.9}}
+
+.card{background:#fff;border-radius:24px;padding:22px 16px 20px;margin-bottom:16px}
+.card h3{font-family:var(--display);font-weight:400;font-size:1.4rem;line-height:1.3;margin-bottom:6px}
+.card > p{font-size:.95rem;line-height:1.55;margin-bottom:14px}
+.terms{background:var(--cl);border-radius:16px;padding:14px;margin-bottom:10px;font-size:.9rem;line-height:1.5}
+.terms div{display:flex;gap:10px;padding:3px 0}
+.terms dt{flex:none;width:5.2em;font-family:var(--display)}
+.lbl{display:block;font-family:var(--display);font-size:1.08rem;margin:18px 0 8px}
+.lbl small{font-family:var(--body);font-size:.85rem;color:var(--ink-soft);margin-left:4px}
+.with{border-top:2.5px dashed var(--line);margin-top:22px;padding-top:18px}
+.with-more{margin-top:4px}
+.fine{font-size:.85rem;color:var(--ink-soft);line-height:1.55;margin-top:10px}
+.card .btn{margin-top:22px}
+.card .q-msg{margin-top:12px}
+.center{text-align:center}
+
+/* ───────── 알림 띠 ───────── */
+.toast{
+  position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;
+  max-width:536px;margin:0 auto;background:var(--ink);color:#fff;border-radius:18px;
+  padding:13px 12px 13px 16px;display:flex;align-items:center;gap:8px;font-size:.92rem;line-height:1.45;
+}
+.toast span{flex:1}
+.toast button{background:none;border:0;color:var(--yellow);padding:8px 6px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-size:.9rem;white-space:nowrap}
+.toast .x{text-decoration:none;color:#fff;font-size:1.2rem;line-height:1;padding:6px 8px}
+
+.foot{background:var(--ink);color:#fff;font-size:.88rem;padding:22px 0 calc(26px + env(safe-area-inset-bottom));line-height:1.6}
+.foot b{font-family:var(--display);font-weight:400;font-size:1rem}
+
+@media (min-width:600px){
+  .q{padding:24px 22px 22px}
+  .card{padding:26px 22px 24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .confetti{display:none}
+}
+</style>
+</head>
+<body>
+
+<div id="preview" class="preview" hidden>미리보기 상태입니다. Firebase 프로젝트 ID를 넣기 전에는 응답이 저장되지 않습니다.</div>
+
+<!-- ═════════ 설문 화면 ═════════ -->
+<main id="survey">
+  <header class="hero">
+    <div class="wrap">
+      <svg class="hero-art" viewBox="0 0 328 112" aria-hidden="true">
+        <path d="M8 -18h96a48 48 0 0 1-96 0z" fill="#62CBF2"/>
+        <circle cx="286" cy="26" r="56" fill="#FF86AE"/>
+        <path d="M126 54q11-20 22 0t22 0t22 0" fill="none" stroke="#5FD694" stroke-width="10" stroke-linecap="round"/>
+        <path d="M196 62l36 44h-58z" fill="#A58BFF"/>
+        <path d="M44 62c3 14 8 19 22 22c-14 3-19 8-22 22c-3-14-8-19-22-22c14-3 19-8 22-22z" fill="#FFA24A"/>
+        <circle cx="112" cy="94" r="9" fill="#fff"/>
+        <circle cx="254" cy="98" r="6" fill="#fff"/>
+        <circle cx="150" cy="16" r="6" fill="#fff"/>
+      </svg>
+      <span class="org" id="orgName">전교조 대전지부 참교육실</span>
+      <h1>2027년에 어떤 행사가 열리면 좋을까요?</h1>
+      <ul class="facts">
+        <li>약 5분</li>
+        <li id="periodText">12월 1일(화) ~ 12월 14일(월)</li>
+        <li>익명 설문</li>
+      </ul>
+      <div class="ticket">
+        <svg viewBox="0 0 54 54" aria-hidden="true">
+          <path d="M19 8q-4 5 0 9M28 6q-4 5 0 10" fill="none" stroke="#2B2440" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M38 27h3a7 7 0 0 1 0 14h-4" fill="none" stroke="#2B2440" stroke-width="2.5"/>
+          <path d="M9 22h30v13a13 13 0 0 1-13 13h-4a13 13 0 0 1-13-13z" fill="#FFA24A" stroke="#2B2440" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <p><strong>커피 쿠폰 5,000원</strong>설문에 참여하신 모든 분께 보내 드립니다.</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="band intro">
+    <div class="wrap">
+      <p>참교육실은 선생님들을 위한 강연, 연수, 소모임, 참실한마당 같은 행사를 준비하고 운영하는 곳입니다. 2027년 행사 계획을 세우기 전에, 선생님들께서 요즘 학교에서 어떤 점이 힘드신지, 어떤 행사에 참여하고 싶으신지 여쭙니다. 응답해 주신 내용은 내년에 열 행사의 종류와 일정, 예산을 정하는 데 사용합니다.</p>
+      <ul>
+        <li style="--d:var(--pink)">이름이나 연락처를 묻지 않는 익명 설문입니다.</li>
+        <li style="--d:var(--blue)">답변은 이 기기에 자동으로 저장됩니다. 중간에 창을 닫아도 같은 기기에서 다시 열면 이어서 쓸 수 있습니다.</li>
+        <li style="--d:var(--green)">설문을 제출하면 바로 커피 쿠폰 신청 칸이 나옵니다. 휴대전화 번호는 설문 답변과 따로 저장합니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <form id="form" novalidate autocomplete="off">
+    <div class="board">
+      <div class="wrap">
+        <nav class="dots" id="dots" aria-label="문항 바로 가기"></nav>
+        <svg class="saved" id="saved" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="#5FD694" stroke="#2B2440" stroke-width="2"/><path d="M5.4 9.3l2.4 2.4 4.8-5" fill="none" stroke="#2B2440" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="count"><span id="countNum">0</span>/<span id="countAll">15</span><span class="sr" id="countSr" aria-live="polite"></span></div>
+      </div>
+    </div>
+
+    <div id="parts"></div>
+
+    <section class="band send">
+      <div class="wrap">
+        <h2>여기까지 답하셨다면 제출해 주세요</h2>
+        <p>제출한 뒤에는 답변을 고칠 수 없습니다. 제출하면 바로 커피 쿠폰 신청 칸이 나옵니다.</p>
+        <div class="alert" id="sendAlert" role="alert" hidden></div>
+        <button class="btn" id="sendBtn" type="submit">설문 제출하기</button>
+      </div>
+    </section>
+  </form>
+</main>
+
+<!-- ═════════ 제출 뒤 화면 ═════════ -->
+<section id="done" class="done" hidden>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+  <div class="wrap">
+    <svg class="stamp" viewBox="0 0 200 200" role="img" aria-label="참 고맙습니다 도장">
+      <defs>
+        <path id="arcTop" d="M42 100a58 58 0 0 1 116 0"/>
+        <path id="arcBot" d="M28 100a72 72 0 0 0 144 0"/>
+      </defs>
+      <circle cx="100" cy="100" r="93" fill="none" stroke="currentColor" stroke-width="7"/>
+      <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <text font-size="15" letter-spacing="2"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">2027 참교육실</textPath></text>
+      <text x="100" y="112" text-anchor="middle" font-size="54">참</text>
+      <text x="100" y="143" text-anchor="middle" font-size="25">고맙습니다</text>
+      <text font-size="13" letter-spacing="9"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">★★★</textPath></text>
+    </svg>
+    <h2 id="doneTitle" tabindex="-1">설문이 제출되었습니다</h2>
+    <p class="done-lead">답해 주셔서 고맙습니다. 보내 주신 응답은 2027년 참교육실 행사를 정하는 데 사용합니다.</p>
+
+    <!-- 커피 쿠폰 신청 -->
+    <form id="couponForm" class="card c-pink" novalidate>
+      <h3>커피 쿠폰 신청</h3>
+      <p>5,000원 상당의 커피 쿠폰을 받으실 휴대전화 번호를 적어 주세요. 번호는 설문 답변과 따로 저장하며, 답변과 연결하지 않습니다.</p>
+      <dl class="terms">
+        <div><dt>수집 항목</dt><dd>휴대전화 번호</dd></div>
+        <div><dt>이용 목적</dt><dd>설문 참여 감사 커피 쿠폰 발송</dd></div>
+        <div><dt>보유 기간</dt><dd>쿠폰 발송이 끝나면 바로 삭제 (늦어도 2026년 12월 31일까지)</dd></div>
+        <div><dt>거부할 권리</dt><dd>동의하지 않으셔도 됩니다. 다만 동의하지 않으시면 쿠폰을 보내 드릴 수 없습니다.</dd></div>
+      </dl>
+      <label class="chip"><input type="checkbox" id="cAgree"><span class="chip-bg"></span><span class="mark sq"></span><span class="chip-t">위 내용을 읽었고, 휴대전화 번호 수집과 이용에 동의합니다.</span></label>
+
+      <label class="lbl" for="cPhone">쿠폰을 받으실 휴대전화 번호</label>
+      <input class="field" id="cPhone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="010-1234-5678" maxlength="13">
+
+      <div class="with">
+        <label class="chip"><input type="checkbox" id="cWith"><span class="chip-bg"></span><span class="mark sq"></span><span class="chip-t">2027년 참교육실 활동에 함께하고 싶습니다. (원하시는 분만 선택해 주세요)</span></label>
+        <div class="with-more" id="withMore" hidden>
+          <label class="lbl" for="cName">이름</label>
+          <input class="field" id="cName" type="text" autocomplete="name" maxlength="20">
+          <label class="lbl" for="cAct">함께하고 싶은 활동 <small>적지 않아도 됩니다</small></label>
+          <input class="field" id="cAct" type="text" maxlength="100" placeholder="예: 북토크 기획, 행사 당일 사진 촬영">
+          <p class="fine">이름과 휴대전화 번호를 2027년 참교육실 활동 연락에 사용하는 데 동의하시는 것으로 봅니다. 이 정보는 2027년 12월 31일까지 보관한 뒤 삭제합니다.</p>
+        </div>
+      </div>
+
+      <p class="q-msg" id="couponMsg" role="alert" hidden></p>
+      <button class="btn" id="couponBtn" type="submit">커피 쿠폰 신청하기</button>
+      <p class="center"><button class="linkbtn" id="couponSkip" type="button">쿠폰을 받지 않고 마치기</button></p>
+    </form>
+
+    <div id="couponDone" class="card c-green" hidden>
+      <h3 id="couponDoneTitle" tabindex="-1">커피 쿠폰 신청이 접수되었습니다</h3>
+      <p id="couponSendText">응답 기간이 끝난 뒤 문자로 보내 드립니다.</p>
+    </div>
+
+    <div id="shareCard" class="card c-blue" hidden>
+      <h3>주변 선생님께도 알려 주세요</h3>
+      <p>응답이 많을수록 선생님들께 필요한 행사를 더 정확하게 준비할 수 있습니다. 조합원이 아닌 선생님도 참여하실 수 있습니다.</p>
+      <button class="btn btn-light" id="shareBtn" type="button">설문 링크 공유하기</button>
+      <p class="q-msg center" id="shareMsg" style="color:var(--ink)" hidden></p>
+    </div>
+
+    <p class="center"><button class="linkbtn" id="resetBtn" type="button">이 기기로 다른 선생님이 응답하기</button></p>
+  </div>
+</section>
+
+<!-- ═════════ 마감 화면 ═════════ -->
+<section id="closed" class="done" hidden>
+  <div class="wrap">
+    <h2>설문이 마감되었습니다</h2>
+    <p class="done-lead">응답 기간이 끝났습니다. 관심 가져 주셔서 고맙습니다.</p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap"><b id="footOrg">전교조 대전지부 참교육실</b><div id="footContact" hidden></div></div>
+</footer>
+
+<div class="toast" id="toast" role="status" hidden>
+  <span>지난번에 쓰시던 답변을 불러왔습니다.</span>
+  <button type="button" id="toastReset">처음부터 다시 쓰기</button>
+  <button type="button" class="x" id="toastClose" aria-label="닫기">×</button>
+</div>
+
+<script>
+(function () {
+'use strict';
+
+/* ══════════════════════════════════════════════════════════════
+   1. 설정  ← 배포 전에 이 부분만 고치면 됩니다
+   ══════════════════════════════════════════════════════════════ */
+var CONFIG = {
+  // Firebase 콘솔 > 프로젝트 설정에 나오는 "프로젝트 ID". 비워 두면 미리보기 상태(저장 안 됨)로 열립니다.
+  firebaseProjectId: 'cham-4227a',
+  // 보통은 비워 둡니다. 저장이 안 될 때만 Firebase 설정의 apiKey 값을 넣어 보세요.
+  firebaseApiKey: '',
+
+  orgName: '전교조 대전지부 참교육실',
+  periodText: '12월 1일(화) ~ 12월 14일(월)',
+  closeAt: '2026-12-14T23:59:59+09:00',            // 이 시각이 지나면 마감 화면이 나옵니다. 마감을 두지 않으려면 ''.
+  couponSendText: '응답 기간이 끝난 뒤 문자로 보내 드립니다.',
+  contact: ''                                      // 예: '문의: 참교육실 홍길동 010-0000-0000'. 비워 두면 표시하지 않습니다.
+};
+
+/* ══════════════════════════════════════════════════════════════
+   2. 문항  ← 문구를 고치려면 여기를 고칩니다
+   - id는 구글 시트의 열 이름과 연결되어 있으니 바꾸지 마세요.
+   - 보기를 { label:'…', other:true }로 쓰면 "기타" 입력 칸이 열립니다.
+   - 보기를 { label:'…', only:true }로 쓰면 그 보기만 단독으로 선택됩니다.
+   ══════════════════════════════════════════════════════════════ */
+var OTHER = '기타';
+var GRID_CHOICES = ['꼭 참여하고 싶다', '참여하고 싶다', '잘 모르겠다', '참여할 생각이 없다'];
+
+var PARTS = [
+  {
+    color: 'pink', title: '응답자 정보',
+    desc: '선생님의 학교급, 경력, 조합 가입 여부를 여쭙니다. 경력별 모임과 신규 조합원 환영 행사의 규모를 정하는 데 사용합니다.',
+    questions: [
+      { id: 'q1', type: 'single', required: true, cols: 2,
+        title: '선생님께서 근무하시는 학교급을 골라 주세요.',
+        options: ['유치원', '초등학교', '중학교', '고등학교', '특수학교', { label: OTHER, other: true }] },
+      { id: 'q2', type: 'single', required: true, cols: 2,
+        title: '선생님의 교직 경력은 몇 년인가요?',
+        options: ['1~2년', '3~5년', '6~10년', '11~20년', '21년 이상'] },
+      { id: 'q3', type: 'single', required: true,
+        title: '선생님은 전교조 조합원이신가요?',
+        options: ['네, 2026년에 가입했습니다.', '네, 2025년 이전에 가입했습니다.', '아니요, 조합원이 아닙니다.'] },
+      { id: 'q4', type: 'multi', required: true,
+        title: '2026년에 참여하신 참교육실 행사를 모두 골라 주세요.',
+        options: ['코칭 연수', '바이브코딩 소모임', '어린이날 교실 과자 선물', '소모임', '참실한마당 (소모임의 날)',
+                  { label: '참여한 행사가 없습니다.', only: true }, { label: OTHER, other: true }] }
+    ]
+  },
+  {
+    color: 'blue', title: '요즘의 교직 생활',
+    desc: '요즘 학교에서 겪고 계신 어려움을 여쭙니다. 정해진 답은 없으니, 선생님께서 실제로 느끼시는 대로 골라 주세요. 응답 결과는 내년에 어떤 행사를 더 많이 열지 정하는 데 사용합니다.',
+    questions: [
+      { id: 'q5', type: 'multi', required: true, max: 3,
+        title: '요즘 학교생활에서 선생님을 가장 힘들게 하는 것은 무엇인가요?',
+        options: ['학부모 민원', '아동학대로 신고될 수 있다는 불안', '학생 생활지도', '수업과 관계없는 행정업무', '수업 준비와 평가',
+                  '동료 교사나 관리자와의 관계', '보수와 처우', '몸과 마음의 건강 문제', '육아나 가족 돌봄과 학교 일을 함께 해내는 것',
+                  { label: OTHER, other: true }] },
+      { id: 'q6', type: 'single', required: true, numeric: true,
+        title: '지난 1년 동안 학교 일로 인한 피로를 어느 정도 느끼셨나요?',
+        // 화면에는 문장만 보이고, 구글 시트에는 1~5 숫자로 저장됩니다.
+        options: [{ value: '1', label: '거의 느끼지 않았다' }, { value: '2', label: '조금 느꼈다' }, { value: '3', label: '보통이다' },
+                  { value: '4', label: '많이 느꼈다' }, { value: '5', label: '매우 많이 느꼈다' }] },
+      { id: 'q7', type: 'multi', required: true, max: 2,
+        title: '2027년에 참교육실에서 가장 도움을 받고 싶은 부분은 무엇인가요?',
+        options: ['쉬면서 몸과 마음을 회복하는 시간', '고민을 편하게 나눌 수 있는 동료 교사와의 만남',
+                  '학부모 민원이나 아동학대 신고를 받았을 때 대응하는 방법', '수업과 생활지도 방법',
+                  'AI 같은 새로운 디지털 도구를 수업과 업무에 활용하는 방법', '교실에서 있었던 일을 글로 기록하는 방법',
+                  '교육 정책과 현안을 공부하고 의견을 내는 활동', { label: OTHER, other: true }] }
+    ]
+  },
+  {
+    color: 'green', title: '2027년 참교육실 행사',
+    desc: '2027년에 열려고 준비 중인 행사들입니다. 각 행사에 얼마나 참여하고 싶으신지 알려 주세요. "꼭 참여하고 싶다"를 많이 고른 행사부터 우선 준비하고 예산을 배정합니다.',
+    questions: [
+      { id: 'q8', type: 'grid', required: true,
+        title: '아래 행사에 각각 얼마나 참여하고 싶으신가요?',
+        rows: [
+          { id: 'q8_01', label: '코칭 연수', desc: '대화로 동료와 학생을 돕는 코칭 방법을 여러 번에 걸쳐 배우는 연수' },
+          { id: 'q8_02', label: '회복 워크숍', desc: '서준호 선생님의 책 『착한 선생님을 위한 심리학』을 함께 읽고, 지친 마음을 돌보는 방법을 배우는 워크숍' },
+          { id: 'q8_03', label: '독서와 쉼', desc: '방학 중 하루, 조용한 장소에서 책을 읽으며 편하게 쉬는 행사' },
+          { id: 'q8_04', label: '경력별 대화 모임', desc: '신규, 저경력, 고경력 교사가 경력이 비슷한 선생님들과 식사하며 고민을 나누는 모임' },
+          { id: 'q8_05', label: '신규·선배 교사 대화 모임', desc: '신규 교사와 경력이 많은 선배 교사가 한자리에서 이야기를 나누는 모임' },
+          { id: 'q8_06', label: '북토크', desc: '책을 쓴 작가를 초청해 책 내용과 교육 이야기를 나누는 행사 (연 2회)' },
+          { id: 'q8_07', label: '바이브코딩 소모임', desc: '코딩을 몰라도 AI의 도움을 받아 교실에서 쓸 웹앱을 직접 만들어 보는 모임' },
+          { id: 'q8_08', label: '글쓰기 특강', desc: '교실에서 있었던 일과 교사로서의 생각을 글로 기록하는 방법을 배우는 강의' },
+          { id: 'q8_09', label: '교육활동 보호 연수', desc: '학부모 민원이나 아동학대 신고를 받았을 때의 대응 절차와 법률 지원 받는 방법을 안내하는 연수' },
+          { id: 'q8_10', label: '소모임', desc: '관심사가 같은 교사들이 정기적으로 만나 함께 활동하는 모임' },
+          { id: 'q8_11', label: '챌린지 모임', desc: '독서, 운동, 글쓰기 같은 작은 습관을 정해 한 달 또는 100일 동안 함께 실천하는 모임' },
+          { id: 'q8_12', label: '초청 강연', desc: '교육, 사회, 삶에 관해 널리 알려진 강연자를 초청해 듣는 강연' },
+          { id: 'q8_13', label: '참실한마당', desc: '연말에 소모임 활동을 발표하고 체험 부스를 운영하는 교사 행사' }
+        ] },
+      { id: 'q9', type: 'multi', required: false, max: 2,
+        title: '초청 강연에서 어떤 주제를 듣고 싶으신가요?',
+        options: ['교사의 스트레스와 마음 건강', '민주주의와 시민의 삶', '요즘 아이들과 교육에 대한 이해', '말하기와 소통 방법', { label: OTHER, other: true }],
+        extra: { id: 'q9_speaker', label: '초청하고 싶은 강연자가 있다면 적어 주세요.' } },
+      { id: 'q10', type: 'text', required: false,
+        title: '북토크에서 함께 읽고 싶은 책이나 초청하고 싶은 작가가 있다면 적어 주세요.' },
+      { id: 'q11', type: 'multi', required: false,
+        title: '참여해 보고 싶은 챌린지를 모두 골라 주세요.',
+        options: ['100일 동안 매일 짧은 글쓰기', '한 달에 책 한 권 읽기', '걷기나 운동', '하루 한 줄 감사 일기', '하루 한 줄 수업 기록', { label: OTHER, other: true }] },
+      { id: 'q12', type: 'multi', required: true,
+        title: '참교육실 행사에 참여하기 어려운 이유가 있다면 모두 골라 주세요.',
+        options: ['행사 시간에 다른 일정이 있어서', '행사 장소가 멀어서', '육아나 가족 돌봄 때문에', '아는 사람이 없어서 가기 어색해서',
+                  '행사 소식을 늦게 알게 되어서', '행사 내용이 나에게 필요하지 않아서',
+                  { label: '특별히 어려운 점은 없습니다.', only: true }, { label: OTHER, other: true }] }
+    ]
+  },
+  {
+    color: 'purple', title: '함께하기',
+    desc: '2027년 참교육실 활동을 함께 준비하실 분을 찾고 있습니다. 부담 갖지 않으셔도 되고, 하고 싶은 만큼만 골라 주세요.',
+    questions: [
+      { id: 'q13', type: 'multi', required: true,
+        title: '2027년 참교육실 활동에서 맡아 보고 싶은 역할이 있다면 모두 골라 주세요.',
+        options: ['북토크·독서 행사를 함께 기획하는 팀(TF)', '행사 당일 진행 돕기 (사회, 사진 촬영, 안내 등)', '소모임을 새로 열거나 운영하기',
+                  '챌린지 모임을 이끌기', '강사로 참여하거나 내가 잘하는 것을 나누기', { label: '이번에는 행사 참여만 하겠습니다.', only: true }],
+        note: '역할을 고르신 분은 설문을 제출한 뒤 나오는 커피 쿠폰 신청 칸에서 이름을 함께 남겨 주세요. 참교육실에서 연락드리겠습니다.' },
+      { id: 'q14', type: 'text', required: false,
+        title: '직접 열어 보고 싶은 소모임 주제가 있다면 적어 주세요.' },
+      { id: 'q15', type: 'text', long: true, required: false,
+        title: '참교육실에 바라는 점이나 하고 싶은 말씀이 있다면 자유롭게 적어 주세요.' }
+    ]
+  }
+];
+
+/* ══════════════════════════════════════════════════════════════
+   3. 동작  ← 여기부터는 고치지 않아도 됩니다
+   ══════════════════════════════════════════════════════════════ */
+var KEY_DRAFT = 'chamsil2027:draft:v1';
+var KEY_STATUS = 'chamsil2027:status:v1';
+var BAND_BG = { pink: 'var(--pink-l)', blue: 'var(--blue-l)', green: 'var(--green-l)', purple: 'var(--purple-l)' };
+
+var $ = function (id) { return document.getElementById(id); };
+var esc = function (s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+};
+var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+
+/* 저장소: localStorage를 쓸 수 없는 환경에서는 메모리에만 보관합니다 */
+var mem = {};
+var store = {
+  get: function (k) {
+    try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : (mem[k] || null); }
+    catch (e) { return mem[k] || null; }
+  },
+  set: function (k, v) {
+    mem[k] = v;
+    try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; }
+  },
+  del: function (k) {
+    delete mem[k];
+    try { localStorage.removeItem(k); } catch (e) { /* 무시 */ }
+  }
+};
+
+function newId() {
+  var abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789', out = '', i;
+  var buf = new Uint8Array(20);
+  if (window.crypto && crypto.getRandomValues) { crypto.getRandomValues(buf); }
+  else { for (i = 0; i < 20; i++) buf[i] = Math.floor(Math.random() * 256); }
+  for (i = 0; i < 20; i++) out += abc[buf[i] % abc.length];
+  return out;
+}
+
+/* 문항 목록 정리 */
+var ALL = [];
+var Q = {};
+PARTS.forEach(function (p) {
+  p.questions.forEach(function (q) {
+    if (q.options) {
+      q.options = q.options.map(function (o) {
+        o = typeof o === 'string' ? { label: o } : o;
+        if (o.value === undefined) o.value = o.label;
+        return o;
+      });
+    }
+    q.color = p.color;
+    q.no = ALL.length + 1;
+    ALL.push(q);
+    Q[q.id] = q;
+  });
+});
+
+var state = { id: newId(), answers: {} };
+var A = state.answers;
+
+/* ───── 화면 그리기 ───── */
+function hintText(q) {
+  var t = '';
+  if (q.type === 'single') t = '하나만 골라 주세요.';
+  else if (q.type === 'multi') t = q.max ? q.max + '개까지 고를 수 있습니다.' : '해당하는 것을 모두 골라 주세요.';
+  else if (q.type === 'grid') t = '행사마다 하나씩 골라 주세요.';
+  if (!q.required) t += (t ? ' ' : '') + '답하지 않아도 되는 문항입니다.';
+  return t;
+}
+
+function chipHtml(type, name, o, qid, rowId) {
+  return '<label class="chip">' +
+    '<input type="' + type + '" name="' + esc(name) + '" value="' + esc(o.value) + '" data-q="' + qid + '"' +
+      (rowId ? ' data-row="' + rowId + '"' : '') + (o.only ? ' data-only="1"' : '') + '>' +
+    '<span class="chip-bg"></span>' +
+    (rowId ? '' : '<span class="mark' + (type === 'checkbox' ? ' sq' : '') + '"></span>') +
+    '<span class="chip-t">' + esc(o.label) + '</span></label>';
+}
+
+function questionHtml(q) {
+  var body = '';
+  if (q.type === 'single' || q.type === 'multi') {
+    var type = q.type === 'single' ? 'radio' : 'checkbox';
+    body += '<div class="opts' + (q.cols === 2 ? ' opts-2' : '') + '">' +
+      q.options.map(function (o) { return chipHtml(type, q.id, o, q.id); }).join('') + '</div>';
+    if (q.options.some(function (o) { return o.other; })) {
+      body += '<input class="field other" type="text" data-field="' + q.id + '_etc" maxlength="200" ' +
+        'placeholder="어떤 내용인지 적어 주세요" aria-label="기타 내용" hidden>';
+    }
+    if (q.max) body += '<p class="limit" data-limit hidden>' + q.max + '개까지 고를 수 있습니다. 다른 것을 고르려면 먼저 고른 것 하나를 눌러 빼 주세요.</p>';
+    if (q.extra) {
+      body += '<label class="extra"><span>' + esc(q.extra.label) + '</span>' +
+        '<input class="field" type="text" data-field="' + q.extra.id + '" maxlength="200"></label>';
+    }
+  } else if (q.type === 'grid') {
+    body += '<p class="g-count" aria-live="polite">' + q.rows.length + '개 행사 중 <span data-gcount>0</span>개에 답했습니다</p>';
+    body += q.rows.map(function (r) {
+      return '<div class="g-row" data-grow="' + r.id + '" role="radiogroup" aria-labelledby="' + r.id + '-t">' +
+        '<h4 id="' + r.id + '-t">' + esc(r.label) + '<small hidden>골라 주세요</small></h4><p>' + esc(r.desc) + '</p>' +
+        '<div class="g-opts">' + GRID_CHOICES.map(function (c) {
+          return chipHtml('radio', r.id, { value: c, label: c }, q.id, r.id);
+        }).join('') + '</div></div>';
+    }).join('');
+  } else if (q.type === 'text') {
+    body += q.long
+      ? '<textarea class="field" data-field="' + q.id + '" maxlength="2000" aria-labelledby="' + q.id + '-t"></textarea>'
+      : '<input class="field" type="text" data-field="' + q.id + '" maxlength="300" aria-labelledby="' + q.id + '-t">';
+  }
+  var hint = hintText(q);
+  return '<div class="q" id="' + q.id + '" data-q="' + q.id + '" role="group" aria-labelledby="' + q.id + '-t">' +
+    '<div class="q-head"><span class="q-num" aria-hidden="true">' + q.no + '</span>' +
+    '<h3 class="q-title" id="' + q.id + '-t"><span class="sr">' + q.no + '번. </span>' + esc(q.title) + '</h3></div>' +
+    (hint ? '<p class="q-hint">' + hint + '</p>' : '') +
+    '<div class="q-body">' + body + '</div>' +
+    (q.note ? '<p class="q-note">' + esc(q.note) + '</p>' : '') +
+    '<p class="q-msg" data-msg role="alert" hidden></p></div>';
+}
+
+function render() {
+  var prev = '#fff';
+  $('parts').innerHTML = PARTS.map(function (p, i) {
+    var html = '<section class="band c-' + p.color + '" style="--bg:' + BAND_BG[p.color] + ';--prev:' + prev + '">' +
+      '<div class="wrap"><div class="part-head"><span class="part-num" aria-hidden="true">' + (i + 1) + '</span>' +
+      '<div><h2>' + esc(p.title) + '</h2><p>' + esc(p.desc) + '</p></div></div>' +
+      p.questions.map(questionHtml).join('') + '</div></section>';
+    prev = BAND_BG[p.color];
+    return html;
+  }).join('');
+  document.querySelector('.send').style.setProperty('--prev', prev);
+
+  $('dots').innerHTML = ALL.map(function (q) {
+    return '<a class="dot c-' + q.color + '" href="#' + q.id + '" data-dot="' + q.id + '" aria-label="' + q.no + '번 문항으로 가기"><i></i></a>';
+  }).join('');
+  $('countAll').textContent = ALL.length;
+}
+
+/* ───── 답변 상태 ───── */
+function isAnswered(q) {
+  var v = A[q.id];
+  if (q.type === 'single') return !!v;
+  if (q.type === 'multi') return Array.isArray(v) && v.length > 0;
+  if (q.type === 'grid') return q.rows.every(function (r) { return v && v[r.id]; });
+  return typeof v === 'string' && v.trim() !== '';
+}
+function hasOther(q) {
+  var v = A[q.id];
+  return q.type === 'single' ? v === OTHER : Array.isArray(v) && v.indexOf(OTHER) > -1;
+}
+function qEl(q) { return $(q.id); }
+
+function refresh(q) {
+  var el = qEl(q), done = isAnswered(q);
+  el.classList.toggle('is-done', done);
+  if (done) clearMissing(q);
+  var dot = document.querySelector('[data-dot="' + q.id + '"]');
+  dot.classList.toggle('is-done', done);
+  if (done) dot.classList.remove('is-missing');
+
+  var other = el.querySelector('.other');
+  if (other) other.hidden = !hasOther(q);
+
+  if (q.type === 'grid') {
+    var n = q.rows.filter(function (r) { return A[q.id] && A[q.id][r.id]; }).length;
+    el.querySelector('[data-gcount]').textContent = n;
+  }
+}
+function refreshCount() {
+  var n = ALL.filter(isAnswered).length;
+  $('countNum').textContent = n;
+  $('countSr').textContent = ALL.length + '문항 중 ' + n + '개에 답했습니다.';
+}
+function clearMissing(q) {
+  var el = qEl(q);
+  el.classList.remove('is-missing');
+  var m = el.querySelector('[data-msg]');
+  m.hidden = true; m.textContent = '';
+}
+
+/* 저장된 답변을 화면에 다시 채워 넣기 */
+function applyAnswers() {
+  ALL.forEach(function (q) {
+    var el = qEl(q), v = A[q.id];
+    el.querySelectorAll('input[type=radio],input[type=checkbox]').forEach(function (inp) {
+      if (q.type === 'grid') inp.checked = !!v && v[inp.dataset.row] === inp.value;
+      else if (q.type === 'single') inp.checked = v === inp.value;
+      else inp.checked = Array.isArray(v) && v.indexOf(inp.value) > -1;
+    });
+    el.querySelectorAll('[data-field]').forEach(function (f) {
+      f.value = typeof A[f.dataset.field] === 'string' ? A[f.dataset.field] : '';
+    });
+    refresh(q);
+  });
+  refreshCount();
+}
+
+/* ───── 자동 저장 ───── */
+var saveTimer = null, savedTimer = null;
+function saveNow() {
+  clearTimeout(saveTimer); saveTimer = null;
+  store.set(KEY_DRAFT, { id: state.id, answers: A, savedAt: Date.now() });
+  var s = $('saved');
+  s.classList.add('is-on');
+  clearTimeout(savedTimer);
+  savedTimer = setTimeout(function () { s.classList.remove('is-on'); }, 1200);
+}
+function saveSoon() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(saveNow, 250);
+}
+function hasAnyAnswer() {
+  return Object.keys(A).some(function (k) {
+    var v = A[k];
+    if (typeof v === 'string') return v.trim() !== '';
+    if (Array.isArray(v)) return v.length > 0;
+    return v && Object.keys(v).length > 0;
+  });
+}
+
+/* ───── 입력 처리 ───── */
+function onChoice(inp) {
+  var q = Q[inp.dataset.q];
+  if (!q) return;
+  var el = qEl(q);
+  if (q.type === 'grid') {
+    if (!A[q.id] || typeof A[q.id] !== 'object') A[q.id] = {};
+    A[q.id][inp.dataset.row] = inp.value;
+    var row = el.querySelector('[data-grow="' + inp.dataset.row + '"] small');
+    if (row) row.hidden = true;
+  } else if (q.type === 'single') {
+    A[q.id] = inp.value;
+  } else {
+    var boxes = Array.prototype.slice.call(el.querySelectorAll('input[type=checkbox]'));
+    var limit = el.querySelector('[data-limit]');
+    if (limit) limit.hidden = true;
+    if (inp.checked) {
+      if (inp.dataset.only) {
+        boxes.forEach(function (b) { if (b !== inp) b.checked = false; });
+      } else {
+        boxes.forEach(function (b) { if (b.dataset.only) b.checked = false; });
+        if (q.max && boxes.filter(function (b) { return b.checked; }).length > q.max) {
+          inp.checked = false;
+          if (limit) limit.hidden = false;
+        }
+      }
+    }
+    A[q.id] = boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; });
+  }
+  refresh(q);
+  refreshCount();
+  saveSoon();
+  if (hasOther(q) && inp.value === OTHER && inp.checked) {
+    var other = el.querySelector('.other');
+    if (other) other.focus({ preventScroll: true });
+  }
+}
+function onText(f) {
+  A[f.dataset.field] = f.value;
+  var q = Q[f.dataset.field];
+  if (q) { refresh(q); refreshCount(); }
+  saveSoon();
+}
+
+/* ───── 서버로 보내기 (Firestore) ───── */
+function toValue(v) {
+  if (v instanceof Date) return { timestampValue: v.toISOString() };
+  if (Array.isArray(v)) return { arrayValue: { values: v.map(toValue) } };
+  if (typeof v === 'boolean') return { booleanValue: v };
+  if (typeof v === 'number') return Number.isInteger(v) ? { integerValue: String(v) } : { doubleValue: v };
+  return { stringValue: String(v) };
+}
+function toFields(data) {
+  var out = {};
+  Object.keys(data).forEach(function (k) { out[k] = toValue(data[k]); });
+  return out;
+}
+function fetchWithTimeout(url, opt, ms) {
+  if (typeof AbortController === 'undefined') return fetch(url, opt);
+  var ctl = new AbortController();
+  var t = setTimeout(function () { ctl.abort(); }, ms);
+  opt.signal = ctl.signal;
+  return fetch(url, opt).then(function (r) { clearTimeout(t); return r; }, function (e) { clearTimeout(t); throw e; });
+}
+/* 문서 이름(id)을 정해서 보내므로, 같은 응답을 여러 번 보내도 한 건으로만 저장됩니다 */
+async function send(collection, id, data) {
+  if (!CONFIG.firebaseProjectId) { await wait(700); return 'preview'; }
+  var db = 'projects/' + CONFIG.firebaseProjectId + '/databases/(default)/documents';
+  var url = 'https://firestore.googleapis.com/v1/' + db + ':commit' +
+    (CONFIG.firebaseApiKey ? '?key=' + encodeURIComponent(CONFIG.firebaseApiKey) : '');
+  var body = JSON.stringify({ writes: [{ update: { name: db + '/' + collection + '/' + id, fields: toFields(data) } }] });
+  var lastErr = null;
+  for (var i = 0; i < 3; i++) {
+    try {
+      var res = await fetchWithTimeout(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: body }, 15000);
+      if (res.ok) return 'ok';
+      var err = new Error('HTTP ' + res.status);
+      err.status = res.status;
+      err.fatal = [400, 401, 403, 404].indexOf(res.status) > -1;
+      throw err;
+    } catch (e) {
+      lastErr = e;
+      if (e.fatal) break;
+    }
+    if (i < 2) await wait(900 * (i + 1));
+  }
+  throw lastErr;
+}
+function errorText(e) {
+  if (e && e.status === 429) return '오늘 응답이 한꺼번에 몰려 저장이 잠시 멈췄습니다. 내일 다시 눌러 주세요.';
+  if (e && (e.status === 403 || e.status === 404 || e.status === 400 || e.status === 401)) {
+    return '지금은 응답을 받을 수 없는 상태입니다. 번거로우시겠지만 참교육실 담당자에게 알려 주세요.';
+  }
+  if (navigator.onLine === false) return '인터넷 연결이 끊긴 것 같습니다. 연결을 확인한 뒤 다시 눌러 주세요.';
+  return '서버에 연결하지 못했습니다. 잠시 뒤 다시 눌러 주세요.';
+}
+
+function collect() {
+  var out = { v: 1, submittedAt: new Date() };
+  var text = function (k) { return typeof A[k] === 'string' ? A[k].trim() : ''; };
+  ALL.forEach(function (q) {
+    var v = A[q.id];
+    if (q.type === 'single') {
+      if (v) out[q.id] = q.numeric ? Number(v) : v;
+    } else if (q.type === 'multi') {
+      if (Array.isArray(v) && v.length) out[q.id] = v.slice();
+    } else if (q.type === 'grid') {
+      q.rows.forEach(function (r) { if (v && v[r.id]) out[r.id] = v[r.id]; });
+    } else if (text(q.id)) {
+      out[q.id] = text(q.id);
+    }
+    if ((q.type === 'single' || q.type === 'multi') && hasOther(q) && text(q.id + '_etc')) out[q.id + '_etc'] = text(q.id + '_etc');
+    if (q.extra && text(q.extra.id)) out[q.extra.id] = text(q.extra.id);
+  });
+  return out;
+}
+
+/* ───── 제출 ───── */
+function showMissing(list) {
+  list.forEach(function (q) {
+    var el = qEl(q);
+    el.classList.add('is-missing');
+    var m = el.querySelector('[data-msg]');
+    m.textContent = q.type === 'grid' ? '아직 고르지 않은 행사가 있습니다. "골라 주세요"라고 표시된 행사를 확인해 주세요.' : '이 문항에 답해 주세요.';
+    m.hidden = false;
+    document.querySelector('[data-dot="' + q.id + '"]').classList.add('is-missing');
+    if (q.type === 'grid') {
+      q.rows.forEach(function (r) {
+        el.querySelector('[data-grow="' + r.id + '"] small').hidden = !!(A[q.id] && A[q.id][r.id]);
+      });
+    }
+  });
+  var first = list[0], target = qEl(first);
+  if (first.type === 'grid') {
+    var row = first.rows.filter(function (r) { return !(A[first.id] && A[first.id][r.id]); })[0];
+    if (row && (A[first.id] && Object.keys(A[first.id]).length)) target = target.querySelector('[data-grow="' + row.id + '"]');
+  }
+  var box = $('sendAlert');
+  box.innerHTML = '<strong>아직 답하지 않은 필수 문항이 ' + list.length + '개 있습니다</strong>' +
+    list.map(function (q) { return '<a href="#' + q.id + '">' + q.no + '번</a>'; }).join(', ') +
+    ' 문항에 답한 뒤 다시 제출해 주세요. 답하지 않은 첫 문항으로 이동합니다.';
+  box.hidden = false;
+  setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 1200);
+}
+
+var sending = false;
+async function onSubmit(ev) {
+  ev.preventDefault();
+  if (sending) return;
+  var missing = ALL.filter(function (q) { return q.required && !isAnswered(q); });
+  if (missing.length) { showMissing(missing); return; }
+
+  var btn = $('sendBtn'), box = $('sendAlert');
+  sending = true; btn.disabled = true; btn.textContent = '제출하는 중입니다…';
+  box.hidden = true;
+  saveNow();
+  try {
+    await send('responses', state.id, collect());
+    store.set(KEY_STATUS, { submitted: true, coupon: null, at: Date.now() });
+    store.del(KEY_DRAFT);
+    showDone(true);
+  } catch (e) {
+    box.innerHTML = '<strong>제출하지 못했습니다</strong>' + errorText(e) +
+      ' 작성하신 답변은 이 기기에 그대로 저장되어 있으니, 다시 쓰지 않으셔도 됩니다.';
+    box.hidden = false;
+    btn.textContent = '다시 제출하기';
+  } finally {
+    sending = false; btn.disabled = false;
+    if (btn.textContent === '제출하는 중입니다…') btn.textContent = '설문 제출하기';
+  }
+}
+
+/* ───── 제출 뒤 화면 ───── */
+function confetti() {
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var colors = ['#FF86AE', '#62CBF2', '#5FD694', '#A58BFF', '#FFA24A', '#fff'], html = '';
+  for (var i = 0; i < 34; i++) {
+    var s = 8 + Math.random() * 10;
+    html += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;width:' + s.toFixed(0) + 'px;height:' + (s * (0.6 + Math.random() * 0.9)).toFixed(0) +
+      'px;background:' + colors[i % colors.length] + ';border-radius:' + (i % 3 === 0 ? '50%' : '2px') +
+      ';animation-delay:' + (Math.random() * 0.5).toFixed(2) + 's;animation-duration:' + (1.6 + Math.random() * 1.2).toFixed(2) + 's"></i>';
+  }
+  var c = $('confetti');
+  c.innerHTML = html;
+  setTimeout(function () { c.innerHTML = ''; }, 3600);
+}
+function showDone(fresh) {
+  var status = store.get(KEY_STATUS) || {};
+  $('survey').hidden = true;
+  $('toast').hidden = true;
+  var done = $('done');
+  done.hidden = false;
+  $('couponForm').hidden = !!status.coupon;
+  $('couponDone').hidden = status.coupon !== 'done';
+  $('shareCard').hidden = !status.coupon;
+  window.scrollTo(0, 0);
+  if (fresh) {
+    done.classList.add('is-fresh');
+    confetti();
+    $('doneTitle').focus({ preventScroll: true });
+  }
+}
+
+function formatPhone(v) {
+  var d = v.replace(/\D/g, '').slice(0, 11);
+  if (d.length < 4) return d;
+  if (d.length < 8) return d.slice(0, 3) + '-' + d.slice(3);
+  return d.slice(0, 3) + '-' + d.slice(3, 7) + '-' + d.slice(7);
+}
+var couponId = newId(), couponSending = false;
+async function onCoupon(ev) {
+  ev.preventDefault();
+  if (couponSending) return;
+  var msg = $('couponMsg'), btn = $('couponBtn');
+  var phone = $('cPhone').value.replace(/\D/g, '');
+  var withUs = $('cWith').checked, name = $('cName').value.trim(), act = $('cAct').value.trim();
+  var fail = function (text, focusEl) { msg.textContent = text; msg.hidden = false; if (focusEl) focusEl.focus(); };
+  msg.hidden = true;
+  if (!$('cAgree').checked) return fail('쿠폰을 받으시려면 휴대전화 번호 수집과 이용에 동의해 주세요.', $('cAgree'));
+  if (!/^010\d{8}$/.test(phone)) return fail('휴대전화 번호를 010으로 시작하는 숫자 11자리로 적어 주세요.', $('cPhone'));
+  if (withUs && !name) return fail('활동에 함께하시려면 이름을 적어 주세요.', $('cName'));
+
+  var now = new Date();
+  var day = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+  var data = { v: 1, phone: phone, agree: true, day: day };
+  if (withUs) { data.agreeContact = true; data.name = name; if (act) data.activity = act; }
+
+  couponSending = true; btn.disabled = true; btn.textContent = '신청하는 중입니다…';
+  try {
+    await send('coupons', couponId, data);
+    finishCoupon('done');
+  } catch (e) {
+    fail('신청하지 못했습니다. ' + errorText(e));
+  } finally {
+    couponSending = false; btn.disabled = false; btn.textContent = '커피 쿠폰 신청하기';
+  }
+}
+function finishCoupon(kind) {
+  var status = store.get(KEY_STATUS) || { submitted: true };
+  status.coupon = kind;
+  store.set(KEY_STATUS, status);
+  $('couponForm').hidden = true;
+  $('couponDone').hidden = kind !== 'done';
+  $('shareCard').hidden = false;
+  if (kind === 'done') $('couponDoneTitle').focus({ preventScroll: true });
+  $('doneTitle').scrollIntoView({ block: 'start' });
+}
+async function onShare() {
+  var url = location.href.split('#')[0], msg = $('shareMsg');
+  var say = function (t) { msg.textContent = t; msg.hidden = false; };
+  try {
+    if (navigator.share) {
+      await navigator.share({ title: document.title, text: '2027 참교육실 교사 수요조사입니다. 약 5분이면 됩니다.', url: url });
+      return;
+    }
+    await navigator.clipboard.writeText(url);
+    say('링크를 복사했습니다. 메신저에 붙여 넣어 보내 주세요.');
+  } catch (e) {
+    if (e && e.name === 'AbortError') return;
+    say('아래 주소를 길게 눌러 복사해 주세요. ' + url);
+  }
+}
+function resetAll() {
+  store.del(KEY_DRAFT); store.del(KEY_STATUS);
+  location.href = location.href.split('#')[0];
+}
+
+/* ───── 시작 ───── */
+function init() {
+  $('orgName').textContent = CONFIG.orgName;
+  $('footOrg').textContent = CONFIG.orgName;
+  $('periodText').textContent = CONFIG.periodText;
+  $('couponSendText').textContent = CONFIG.couponSendText;
+  if (CONFIG.contact) { $('footContact').textContent = CONFIG.contact; $('footContact').hidden = false; }
+  if (!CONFIG.firebaseProjectId) $('preview').hidden = false;
+
+  render();
+
+  var status = store.get(KEY_STATUS);
+  if (status && status.submitted) { showDone(false); }
+  else if (CONFIG.closeAt && Date.now() > Date.parse(CONFIG.closeAt)) {
+    $('survey').hidden = true; $('closed').hidden = false;
+  } else {
+    var draft = store.get(KEY_DRAFT);
+    if (draft && draft.answers && typeof draft.answers === 'object') {
+      state.id = draft.id || state.id;
+      A = state.answers = draft.answers;
+      if (hasAnyAnswer()) {
+        $('toast').hidden = false;
+        setTimeout(function () { $('toast').hidden = true; }, 9000);
+      }
+    }
+    applyAnswers();
+  }
+
+  var form = $('form');
+  form.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t && (t.type === 'radio' || t.type === 'checkbox')) onChoice(t);
+  });
+  form.addEventListener('input', function (e) {
+    var t = e.target;
+    if (t && t.dataset && t.dataset.field) onText(t);
+  });
+  form.addEventListener('submit', onSubmit);
+  form.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target.tagName === 'INPUT') e.preventDefault();
+  });
+
+  window.addEventListener('pagehide', function () { if (saveTimer) saveNow(); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden' && saveTimer) saveNow();
+  });
+
+  $('toastClose').addEventListener('click', function () { $('toast').hidden = true; });
+  $('toastReset').addEventListener('click', function () {
+    if (confirm('지금까지 쓴 답변을 모두 지우고 처음부터 다시 쓸까요?')) resetAll();
+  });
+
+  $('couponForm').addEventListener('submit', onCoupon);
+  $('cPhone').addEventListener('input', function () { this.value = formatPhone(this.value); });
+  $('cWith').addEventListener('change', function () { $('withMore').hidden = !this.checked; });
+  $('couponSkip').addEventListener('click', function () { finishCoupon('skipped'); });
+  $('shareBtn').addEventListener('click', onShare);
+  $('resetBtn').addEventListener('click', function () {
+    if (confirm('이 기기의 제출 기록을 지우고 새 설문을 엽니다. 이미 제출한 응답은 그대로 남습니다. 계속할까요?')) resetAll();
+  });
+}
+
+init();
+})();
+</script>
+</body>
+</html>
